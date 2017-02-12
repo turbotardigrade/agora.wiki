@@ -1,1 +1,1 @@
-Welcome to the agora wiki!
+To the [GUI Pipe Guideline](https://github.com/turbotardigrade/agora/wiki/GUI-Pipe-API)
