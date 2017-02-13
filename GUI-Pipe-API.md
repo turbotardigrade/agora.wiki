@@ -18,9 +18,13 @@ The `PeerBackend` and `Frontend` is communicating via `stdin` / `stdout` pipes.
 {
    "Alias":"Long",
    "Content":"Life tiny, die never!",
-   "Timestamp":1486890481,
-   "Hash":"QmdFWdZTL5dujL1woPMSe1kpzzTxJdKYpHfL35y5uikkqP",
-   "Key":"TODO"
+   "Timestamp":1486967871,
+   "Hash":"QmS2LEajk9jBm9YRnKMz3ukchmcWymF89d4MFpezYBBCMm",
+   "Key":"TODO",
+   "UserData":{
+      "Score":11,
+      "Flagged":false
+   }
 }
 ```
 
@@ -84,3 +88,25 @@ Note that parent hash refers to the comment it replies to, while post hash still
    }
 ]
 ```
+
+
+## Change UserData of Post and Comment
+E.g. change score to 4711 and change flagged status
+```json
+{
+   "command":"setPostUserData",
+   "arguments":{
+      "hash":"QmS2LEajk9jBm9YRnKMz3ukchmcWymF89d4MFpezYBBCMm",
+      "UserData":{
+         "Score":4711,
+         "Flagged":true
+      }
+   }
+}
+```
+
+```json
+{"status": "success"}
+```
+
+Note: Works similarly for Comments, just use `setCommentUserData` as command
