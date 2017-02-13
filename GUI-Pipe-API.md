@@ -28,6 +28,38 @@ The `PeerBackend` and `Frontend` is communicating via `stdin` / `stdout` pipes.
 }
 ```
 
+## Get all posts
+```json
+{"command":"getPosts"}
+```
+
+```json
+[
+   {
+      "Alias":"Long",
+      "Content":"Life tiny, die never!",
+      "Timestamp":1486967871,
+      "Hash":"QmS2LEajk9jBm9YRnKMz3ukchmcWymF89d4MFpezYBBCMm",
+      "Key":"TODO",
+      "UserData":{
+         "Score":11,
+         "Flagged":false
+      }
+   },
+   {
+      "Alias":"Long",
+      "Content":"Life tiny, die never!",
+      "Timestamp":1486997097,
+      "Hash":"QmeyRdWCpeReyUdfcyMiaXEBJbZvvUwe5BFroTHZ1Lh9k4",
+      "Key":"TODO",
+      "UserData":{
+         "Score":0,
+         "Flagged":false
+      }
+   }
+]
+```
+
 ## Post new Comment to Post
 ```json
 {
